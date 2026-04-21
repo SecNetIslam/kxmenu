@@ -32,6 +32,7 @@
 */
 
 
+@import UIKit;
 #import <Foundation/Foundation.h>
 
 @interface KxMenuItem : NSObject

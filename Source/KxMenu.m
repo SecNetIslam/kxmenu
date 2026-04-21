@@ -36,6 +36,7 @@
  https://github.com/questbeat/QBPopupMenu
 */
 
+@import UIKit;
 #import "KxMenu.h"
 #import <QuartzCore/QuartzCore.h>
 
